@@ -4,29 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+
     <script
       crossorigin
       src="https://unpkg.com/react@18/umd/react.development.js"
     ></script>
+    <!--Purpose: Provides the core React library.-->
     <script
       crossorigin
       src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
     ></script>
+    <!-- /*Purpose: Connects React with the browser DOM.
+
+React creates the UI elements, while React DOM handles rendering those elements into the actual browser DOM.*/ -->
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!--its convert the jsx file to javascript -->
   </head>
   <body>
     <div id="root"></div>
     <div id="react-root"></div>
   </body>
-  <script type="text/javascript">
+  <!-- Imperative  programing -->
+  <script type="text/javascript"> 
     let root = document.getElementById("root");
-    let head1 = document.createElement("h1");
-    head1.textContent = "React Intro";
-    root.appendChild(head1);
+    let element = document.createElement("h1");
+    element.innerText = "Intro to React";
+    root.appendChild(element);
   </script>
-
-  <script type="text/jsx">
+<!-- declarative programing -->
+  <script type="text/jsx"> 
     let root1 = document.getElementById("react-root");
-    ReactDOM.render(<h1>World Tech Galaxy</h1>, root1);
+    ReactDOM.render(<h1>Project time's UP</h1>, root1);
   </script>
 </html>

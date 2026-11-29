@@ -5,3 +5,9 @@ export let logindata={
     password:'$Ik2006',
   
 }
+export let singupdata={
+
+    gmail:"kavin@gamil.com",
+    password:'$Ik2006',
+  
+}
