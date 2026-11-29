@@ -1,5 +1,6 @@
 import React from "react";
 import styled from 'styled-components'
+import Counterapp from "./Counterapp";
 let Button=styled.button
   `background-color:blue;
   color:white;
@@ -50,6 +51,7 @@ const Content = () => {
 <br/>
       <Button onClick={change_trainner}>Trainner 1</Button><br/>
       <Button onClick={change_trainner1}>Trainner 2</Button>
+      <Counterapp/>
       
     </main>
   );
